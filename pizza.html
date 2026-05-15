@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title> PIZZA ORDERING FORM </title>
+	<link rel="icon" href="Dominos.png">
+	<style>
+	input[type=text], select
+	{
+		width:100%;
+		padding: 12px;
+		margin:8px 0;
+		border:1px solid #ccc;
+		border-radius:4px;
+	}
+input[type=number]
+	{
+		width:100%;
+		padding: 12px;
+		margin:8px 0;
+		border:1px solid #ccc;
+		border-radius:4px;
+	}
+	input[type=date]
+	{
+		width:100%;
+		padding: 12px;
+		margin:8px 0;
+		border:1px solid #ccc;
+		border-radius:4px;
+	}
+	input[type=checkbox]
+	{
+		width:50%;
+		padding: 12px;
+	}
+	button
+	{
+		background-color: #E73121;
+		color: white;
+		padding:10px 10px;
+		text-align: center;
+		font-size: 20px;
+		border-radius: 5px;
+	}
+</style>
+</head> 
+<body>
+	<table align="center" width="40%">
+		<tr>
+			<td><img src="Dominos.png" height="150" width="150"> </td>
+			<td><h1 style="color:#E73121;"> PIZZA ORDERING FORM </h1></td>
+		</tr>
+	</table>
+	<hr style="border:2px solid #006491;">
+	<table align="center" width="50%">
+		<tr>
+			<td> ENTER CUSTOMER NAME </td>
+			<td> <input type="text"></td>
+		</tr>
+		<tr>
+			<td> ENTER CUSTOMER ADDRESS </td>
+			<td> <input type="text"></td>
+		</tr>
+		<tr>
+			<td> ENTER CUSTOMER CONTACT </td>
+			<td> <input type="number"></td>
+		</tr>
+		<tr>
+			<td> ENTER ORDER DATE </td>
+			<td> <input type="date"></td>
+		</tr>
+		<tr>
+			<td> SELECT SIZE OF PIZZA </td>
+			<td>
+				<select>
+					<option> SMALL </option>
+					<option> MEDIUM </option>
+					<option> LARGE </option>
+					<option> REGULAR </option>
+				</select>
+			</td>
+		</tr>
+		<tr>
+			<td> PIZZA TOPPINGS </td>
+			<td><input type="checkbox">CHILLI
+				<input type="checkbox">CHEESE 
+				<input type="checkbox">PEPPERONI
+			</td>
+		</tr>
+		<tr>
+			<td> MODE OF PAYMENT </td>
+			<td><input type="radio"> COD
+				<input type="radio"> UPI
+				<input type="radio">Internet Banking
+				<input type="radio"> DEBIT/CREDIT CARD
+			</td>
+		</tr>
+		<tr>
+			<td></td>
+			<td> <button onclick="orderpizza()">PLACE ORDER</button>
+		</tr>
+
+	</table>
+</head> 
+<body>
+	<h2 style="text-align:center;color:brown;">Our Location</h2>
+
+<div style="text-align:center;">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d61414.1591315008!2d74.43028894863282!3d15.836352699999994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bbf668466dcebd3%3A0xd216ee71141a5b!2sDomino&#39;s%20Pizza%20%7C%20Tilakwadi%2C%20Belgaum!5e0!3m2!1sen!2sin!4v1767678524226!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+</div>
+
+</body>
+</html>
+
+
